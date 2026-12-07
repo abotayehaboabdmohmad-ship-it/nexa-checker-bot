@@ -13,4 +13,7 @@ services:
 
 databases:
   - name: nexa-db
-    plan: starter
+    # "starter" is a legacy Postgres plan Render no longer accepts
+    # for new databases (rejected 2026-12-07) — the live nexa-db
+    # was created manually at this spec plan instead.
+    plan: 0.1c-256mb
