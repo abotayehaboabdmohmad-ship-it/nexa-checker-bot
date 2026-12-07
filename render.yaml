@@ -1,0 +1,16 @@
+# Render Blueprint for the Nexa checker bot (migration pilot).
+# Render reads this file from the repo and creates the database
+# and the background worker. Secrets (BOT_TOKEN and friends) are
+# set in the Render dashboard, NEVER in this file or the repo.
+
+services:
+  - type: worker
+    name: nexa-checker
+    env: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+
+databases:
+  - name: nexa-db
+    plan: starter

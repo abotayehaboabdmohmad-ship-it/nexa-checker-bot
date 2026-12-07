@@ -1,0 +1,10 @@
+# Secrets and local runtime state — never committed.
+.env
+config.env
+__pycache__/
+*.pyc
+*.log
+proxy_pool.json
+proxy_pool.log
+.venv/
+.pytest_cache/
